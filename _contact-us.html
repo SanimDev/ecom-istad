@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISTAD</title>
+  <link rel="icon" href="Images Logo/logoISTAD.png">
+  <!-- material design iconlink -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@6.9.96/css/materialdesignicons.min.css">
+  <script src="https://kit.fontawesome.com/72f9222fb8.js" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+
+<body >
+
+  <!-- header-->
+  <header class="sticky-top ">
+    <!-- Navbar -->
+    <nav class="navbar header-of-card">
+      <div class="container-fluid ">
+        <class class="navbar-brand" href="#" style="font-family: 'Poppins',sans-serif; color:white">
+          <img src="Images Logo/logoISTAD.png" alt="Logo" width="71.5" height="75" class="d-inline-block ">
+          <span class="header-of-card">ISTAD</span>
+        </class>
+        <!-- nav-menu -->
+        <nav class="navbar navbar-expand-lg">
+          <div class="container-fluid ">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse navbar-holder " id="navbarNav">
+              <!-- list menu inline -->
+              <ul class="navbar-nav header-of-card  navbar-holder ">
+                <li>
+                  <a class="nav-link active  text-light   " href="index.html">HOME</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active  text-light" href="category.html">CATEGORY</a>
+                </li>
+                <li class="nav-item dropdown header-of-card">
+                  <a class="nav-link text-light" href="#" data-bs-toggle="dropdown" aria-expanded="false">PRODUCT</a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="productlast.html">Last product</a></li>
+                    <li><a class="dropdown-item" href="#">Trending Product</a></li>
+                    <li><a class="dropdown-item" href="#">Discount Product</a></li>
+                    <li><a class="dropdown-item" href="#">Featured Prodict</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link  active  text-light" href="about-us.html">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link  active  text-light" href="_contact-us.html">CONTACT US</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <!-- Seach -->
+        <nav class="navbar navbar-light ">
+          <div class="container-fluid">
+            <form class="d-flex input-group  ">
+              <input type="search" class="form-control " placeholder="Search" aria-label="Search"
+                aria-describedby="search-addon" />
+              <span class="input-group-text border-0" id="search-addon">
+                <i class="fas fa-search"></i>
+              </span>
+            </form>
+          </div>
+        </nav>
+    </nav>
+  </header>
+  <section class="contact-bg">  <!-- Section body -->
+  <div class="  container d-flex flex-row  flex-wrap  justify-content-between  align-items-stretch p-4 g-2 ">
+    <!-- Contact US -->
+    <div class="col-lg-6 contact-us p-4 " >
+      <h2 style="font-family:'Poppins',serif; font-size: xx-large; color: black;">Contact US</h2>
+      <br><br>
+
+     <form class="form bg-white p-4" style="border-radius: 10px; opacity: 70px; opacity: 85%;">
+       <!-- Input name -->
+       <div class="input mb-3 row g-5">
+        <label for="C-name" class="col-sm-2 col-label-mail" style="font-family:'Poppins',serif;">Name:</label>
+        <div class="col-sm-10">
+          <input type="text" class="form-control-name" placeholder="Enter Your Name" id="inputName" style="height: 45px; ">
+        </div>
+      </div>
+      <!-- Input email -->
+      <div class=" input mb-3 row g-5">
+        <label for="C-mail" class="col-sm-2 col-label-mail" style="font-family:'Poppins',serif;">Email:</label>
+        <div class="col-sm-10">
+          <input type="email" class="form-control-name" placeholder="Example@email.com" id="inputgamil" style="height: 45px;  ">
+        </div>
+      </div>
+      <!--Input message  -->
+      <div class="mb-3 row g-5">
+        <label for="C-message" class="col-sm-2 col-form-label" style="font-family:'Poppins',serif;">Message:</label>
+        <div class="col-sm-10 ">
+          <input type="text" name="C-Message" id="" cols="35" rows="5" placeholder="Message here" style="height: 125px;  ">
+        </div>
+      </div>
+      <div class="mb-3 row g-5">
+        <!-- Button SEND -->
+        <button class=" btnSave p-2 mx-auto" type="submit" style="font-family:'Poppins',serif; width: 100px; ">SEND</button>
+      </div>
+     </form>
+   
+    </div>
+    <!-- Our Location -->
+    <div class="col-lg-6 our-location p-0 text-black">
+      <br>
+      <h2 style="font-family:'Poppins',serif;font-size: xx-large; ">Our Location</h2>
+      <br><br>
+      <h3 style="font-family: 'Poppins',serif; font-size: 30px;">Address :</h3>
+      <a href="#!" style="font-family: 'Poppins',revert; font-size: 16px;">
+        <p style="color: black;">10e0, St376, Boueng Keng Kong 3 <br> Phnom Penh</p>
+      </a>
+
+      <h3 style="font-family: 'Poppins',serif; font-size: 30px;">Working Hours :</h3>
+      <br>
+      <p>Monday - Sunday <br> 08:00AM - 08:00PM </p>
+      <br>
+      <h3 style="font-family: 'Poppins',serif; font-size: 30px; ">Call Us :</h3>
+      <p>
+        <a href="#" style="color: black;">017 ### ###</a>
+        <br>
+        <a href="#" style="color: black;">092 ### ###</a>
+      </p>
+      <br>
+      <h3 style="font-family: 'Poppins',serif; font-size: 30px;">Email Us :</h3>
+      <p>
+        <a style="color: black;" href="mailto: TestingEmail@Example.com" style="font-size: 16px;">TestingEmail@Example.com</a>
+      </p>
+    </div>  
+  </div>
+  </section>
+
+
+
+  <!-- Footer -->
+<footer style="background-color: #233D97;" class="foot  ">
+  <div class="d-flex  justify-content-center a flex-wrap container p-4 background-color: #233D97; ">
+    <!--Grid row-->
+    <div class="row ">
+      <!--Contact US column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0  ">
+        <h5 class="text-uppercase text-white" style="font-family:'Poppins',sans-serif; font-size: 16px;">
+          Contact US</h5>
+        <ul class="list-unstyled mb-0  p-0">
+          <!-- Address -->
+          <li>
+            <span><i class="fa-solid fa-map-location-dot text-white p-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none  "
+              style="font-family: 'Poppins',revert; font-size: 16px;">10e0, St 376, Boueng Keng Kong,
+              Phnom Penh</a>
+          </li>
+          <!-- Phone -->
+          <li>
+            <span><i class="fa-solid fa-mobile-button text-white me-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">017 ### ###</a>
+          </li>
+          <!-- Email -->
+          <li>
+            <span><i class="fa-solid fa-envelope text-light me-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Uknow@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+      <!--Contact US column-->
+
+      <!--Products column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 ">
+        <h5 class="text-uppercase text-white" style="font-family:'Poppins',sans-serif; font-size: 16px;">
+          Products</h5>
+
+        <ul class="list-unstyled mb-0 p-0 ">
+          <li>
+            <a href="#!" class="text-white text-decoration-none "
+              style="font-family: 'Poppins',revert; font-size: 16px;">Last Product</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none "
+              style="font-family: 'Poppins',revert; font-size: 16px;">Trending Product</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none "
+              style="font-family: 'Poppins',revert; font-size: 16px;">Discount Product</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Featured Prodict</a>
+          </li>
+        </ul>
+      </div>
+      <!--Productscolumn-->
+      <!--Information column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 ">
+        <h5 class="text-uppercase text-white" style="font-family:'Poppins',sans-serif; font-size: 16px;">
+          Information</h5>
+        <ul class="list-unstyled mb-0 p-0">
+          <li>
+            <a href="./contact-us.html" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">About US</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Term & Condition</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Return Policy</a>
+          </li>
+          <li>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Privacy Policy</a>
+          </li>
+        </ul>
+      </div>
+      <!--Information column-->
+      <!--Follow UScolumn-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0 ">
+        <h5 class="text-uppercase text-white" style="font-family:'Poppins',sans-serif; font-size: 16px;">
+          Follow US</h5>
+
+        <ul class="list-unstyled p-0">
+          <!-- facebook -->
+          <li>
+            <span><i class="fa-brands fa-facebook text-light me-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Facebook</a>
+          </li>
+          <!-- Youtube -->
+          <li>
+            <span><i class="fa-brands fa-youtube text-light me-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Youtube</a>
+          </li>
+          <!-- Telegram -->
+          <li>
+            <span><i class="fa-brands fa-telegram text-light me-1"></i></span>
+            <a href="#!" class="text-white text-decoration-none"
+              style="font-family: 'Poppins',revert; font-size: 16px;">Telegram</a>
+          </li>
+        </ul>
+      </div>
+      <!--Follow US column-->
+    </div>
+    <!--Grid row-->
+    </section>
+    <!-- Section: Links -->
+  </div>
+  <!-- Grid container -->
+  <!-- Copyright -->
+  <div class="text-center p-2" style="background-color:#233D97">
+    <hr class="line">
+    </br>
+    <p style="font-family: 'Poppins',revert; font-size: 16px; letter-spacing: 2px; color: white;"> © 2022
+      Technology Supplies Development | All Rights Reserved</p>
+  </div>
+</footer>
+<!-- End of Footer -->
+</body>
+
+</html>
